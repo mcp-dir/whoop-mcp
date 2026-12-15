@@ -1,9 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mcp-dir/whoop-mcp",
-  "title": "WHOOP",
-  "description": "Your WHOOP data in the assistant, read-only: recovery, sleep, strain, workouts, cycles and body meas",
-  "version": "0.1.0",
+  "title": "WHOOP MCP Server",
+  "description": "Hosted WHOOP MCP: recovery, HRV, sleep, strain and workouts in Claude and ChatGPT. Read-only.",
+  "version": "0.2.0",
+  "websiteUrl": "https://mcp.ai/whoop",
   "repository": {
     "url": "https://github.com/mcp-dir/whoop-mcp",
     "source": "github"

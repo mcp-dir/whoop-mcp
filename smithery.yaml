@@ -3,20 +3,22 @@
 # Remote HTTP MCP — server hosted at https://api.mcp.ai/p_whoop
 
 name: whoop-mcp
-displayName: "WHOOP"
+displayName: "WHOOP MCP Server"
 description: >
-  Seus dados WHOOP no assistente, somente leitura: recovery, sono, strain, workouts, ciclos e medidas corporais via API oficial v2 (OAuth 2.0). A plataforma fornece a aplicação OAuth, você só clica em Autorizar e loga com sua conta WHOOP, sem informar senha ao assistente. Dados de wearable não substituem avaliação médica.
+  Hosted WHOOP MCP server: ask Claude, ChatGPT or Cursor about your WHOOP recovery, HRV, sleep, strain and workouts. Read-only, through WHOOP's official developer API (v2) with WHOOP OAuth. US$4.90/month, free trial for 24 hours or 10 calls.
 
-version: 0.1.0
+version: 0.2.0
 license: MIT
-homepage: https://github.com/mcp-dir/whoop-mcp
+homepage: https://mcp.ai/whoop
 repository: https://github.com/mcp-dir/whoop-mcp
 
 tags:
   - whoop
-  - brazil
-  - med
-  - vertical
+  - health
+  - fitness
+  - wearables
+  - sleep
+  - hrv
   - read-only
 
 # Remote HTTP MCP — sem startCommand local (servidor já hospedado)
